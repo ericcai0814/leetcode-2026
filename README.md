@@ -40,6 +40,7 @@ leetcode-2026/
 |---|-------|-----------|---------|------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | 2026-05-19 |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | 2026-05-19 |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked list / two pointers | 2026-05-19 |
 
 ## Pattern coverage target by 2026-06-01
 
