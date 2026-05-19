@@ -1,8 +1,7 @@
 // https://leetcode.com/problems/two-sum/
-// O(n) time, O(n) space — one-pass hash map.
-// Trade-off: storing seen values uses O(n) extra space but trades against
-// the O(n²) nested-loop or O(n log n) sort+two-pointer alternatives that
-// would also lose the original indices.
+// O(n) time, O(n) space — 一次遍歷的 hash map。
+// Trade-off：額外 O(n) 空間記錄已看過的值，但換掉 O(n²) 巢狀迴圈或
+// O(n log n) sort + two-pointer（後者還會失去原始索引）。
 
 export function twoSum(nums: number[], target: number): [number, number] {
   const seen = new Map<number, number>();
